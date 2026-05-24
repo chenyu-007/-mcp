@@ -1,0 +1,21 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "douyin-mcp-server"
+version = "1.4.0"
+description = "MCP server for parsing Douyin videos and extracting transcripts"
+readme = "README.md"
+license = { text = "Apache-2.0" }
+requires-python = ">=3.10"
+dependencies = [
+    "mcp>=1.0.0",
+    "requests",
+    "dashscope",
+    "ffmpeg-python",
+    "tqdm",
+]
+
+[project.scripts]
+douyin-mcp-server = "douyin_mcp_server.server:main"

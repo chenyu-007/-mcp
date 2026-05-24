@@ -1,0 +1,7 @@
+# Add this to ~/.codex/config.toml, adjusting paths and API key.
+
+[mcp_servers.douyin-mcp]
+command = 'C:\path\to\douyin-llm-wiki-raw-bundle\mcp-server\.venv\Scripts\douyin-mcp-server.exe'
+
+[mcp_servers.douyin-mcp.env]
+API_KEY = "sk-your-dashscope-or-bailian-key"

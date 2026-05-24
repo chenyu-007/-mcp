@@ -1,0 +1,15 @@
+Title: <source title>
+Source Type: douyin-video
+Source URL: <original Douyin share URL>
+Captured At: YYYY-MM-DD HH:mm:ss +08:00
+Published At: Unknown
+Author: <if available, otherwise Unknown>
+Source ID: <Douyin video ID>
+MCP Tool: extract_douyin_text
+Tags: <comma-separated hashtags, if available>
+Download URL: <no-watermark URL, if available>
+
+---
+
+Raw Text:
+<verbatim transcript text>

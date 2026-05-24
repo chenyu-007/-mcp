@@ -1,0 +1,11 @@
+{
+  "mcpServers": {
+    "douyin-mcp": {
+      "command": "C:\\path\\to\\douyin-llm-wiki-raw-bundle\\mcp-server\\.venv\\Scripts\\douyin-mcp-server.exe",
+      "args": [],
+      "env": {
+        "API_KEY": "sk-your-dashscope-or-bailian-key"
+      }
+    }
+  }
+}
